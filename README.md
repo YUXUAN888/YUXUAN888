@@ -3,11 +3,11 @@
 
 <div align="center">
 
-# Hi, I'm YuXuan 👋
+# Hi, I'm Felix 👋
 
 **Student Developer · Software & Embedded Systems**
 
-🚀 业余开发者 &nbsp;·&nbsp; ☕ 咖啡因驱动
+☕ 咖啡因驱动
 
 <p>
   <a href="https://github.com/YUXUAN888">
